@@ -174,6 +174,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         meta.setUnbreakable(true);
         meta.addItemFlags(ItemFlag.HIDE_UNBREAKABLE);
         meta.getPersistentDataContainer().set(weaponKey, PersistentDataType.STRING, "god_weapon");
+        meta.setCustomModelData(1006);
         god.setItemMeta(meta);
         return god;
     }
@@ -188,6 +189,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         meta.setUnbreakable(true);
         meta.addItemFlags(ItemFlag.HIDE_UNBREAKABLE);
         meta.getPersistentDataContainer().set(weaponKey, PersistentDataType.STRING, "thunder_sword");
+        meta.setCustomModelData(1001);
         sword.setItemMeta(meta);
         return sword;
     }
@@ -202,6 +204,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         meta.setUnbreakable(true);
         meta.addItemFlags(ItemFlag.HIDE_UNBREAKABLE);
         meta.getPersistentDataContainer().set(weaponKey, PersistentDataType.STRING, "explosive_bow");
+        meta.setCustomModelData(1002);
         bow.setItemMeta(meta);
         return bow;
     }
@@ -215,6 +218,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         meta.setUnbreakable(true);
         meta.addItemFlags(ItemFlag.HIDE_UNBREAKABLE);
         meta.getPersistentDataContainer().set(weaponKey, PersistentDataType.STRING, "vampire_axe");
+        meta.setCustomModelData(1003);
         axe.setItemMeta(meta);
         return axe;
     }
@@ -227,6 +231,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         meta.addEnchant(Enchantment.UNBREAKING, 1, true);
         meta.addItemFlags(ItemFlag.HIDE_ENCHANTS);
         meta.getPersistentDataContainer().set(weaponKey, PersistentDataType.STRING, "teleport_rod");
+        meta.setCustomModelData(1004);
         rod.setItemMeta(meta);
         return rod;
     }
@@ -241,6 +246,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         meta.setUnbreakable(true);
         meta.addItemFlags(ItemFlag.HIDE_UNBREAKABLE);
         meta.getPersistentDataContainer().set(weaponKey, PersistentDataType.STRING, "freeze_trident");
+        meta.setCustomModelData(1005);
         trident.setItemMeta(meta);
         return trident;
     }
