@@ -1,0 +1,17 @@
+name: OPWeapons
+version: 1.2
+main: com.example.opweapons.OPWeaponsPlugin
+api-version: '1.21'
+description: Adds 5 OP Weapons + craftable God Weapon with ban ability
+commands:
+  opweapon:
+    description: Get an OP weapon
+    usage: /opweapon <thunder|bow|vampire|teleport|freeze|god>
+    permission: opweapons.give
+permissions:
+  opweapons.give:
+    description: Allows giving OP weapons
+    default: op
+  opweapons.ban.bypass:
+    description: Prevents a player from being banned by the God Weapon
+    default: op
