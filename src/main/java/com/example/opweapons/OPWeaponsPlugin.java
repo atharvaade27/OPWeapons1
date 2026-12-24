@@ -65,22 +65,21 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
     }
 
     private void registerGodWeaponRecipe() {
-        ShapedRecipe recipe = new ShapedRecipe(godRecipeKey, createGodWeapon());
-        recipe.shape(
-                "NSB",
-                "VAT",
-                "FSN"
-        );
-        recipe.setIngredient('N', Material.NETHER_STAR);
-        recipe.setIngredient('S', Material.NETHERITE_SWORD);
-        recipe.setIngredient('B', Material.BOW);
-        recipe.setIngredient('V', Material.NETHERITE_AXE);
-        recipe.setIngredient('A', Material.NETHERITE_SWORD);
-        recipe.setIngredient('T', Material.BLAZE_ROD);
-        recipe.setIngredient('F', Material.TRIDENT);
+    ShapedRecipe recipe = new ShapedRecipe(godRecipeKey, createGodWeapon());
+    recipe.shape(
+            "NSB",
+            "VNT",
+            "FNN"
+    );
+    recipe.setIngredient('N', Material.NETHER_STAR);
+    recipe.setIngredient('S', Material.NETHERITE_SWORD);
+    recipe.setIngredient('B', Material.BOW);
+    recipe.setIngredient('V', Material.NETHERITE_AXE);
+    recipe.setIngredient('T', Material.BLAZE_ROD);
+    recipe.setIngredient('F', Material.TRIDENT);
 
-        Bukkit.removeRecipe(godRecipeKey);
-        Bukkit.addRecipe(recipe);
+    Bukkit.removeRecipe(godRecipeKey);
+    Bukkit.addRecipe(recipe);
     }
 
     @EventHandler
