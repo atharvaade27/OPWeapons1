@@ -69,7 +69,7 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         recipe.shape(
                 "NSB",
                 "VAT",
-                "FSD"
+                "FSN"
         );
         recipe.setIngredient('N', Material.NETHER_STAR);
         recipe.setIngredient('S', Material.NETHERITE_SWORD);
@@ -78,7 +78,6 @@ public class OPWeaponsPlugin extends JavaPlugin implements Listener, CommandExec
         recipe.setIngredient('A', Material.NETHERITE_SWORD);
         recipe.setIngredient('T', Material.BLAZE_ROD);
         recipe.setIngredient('F', Material.TRIDENT);
-        recipe.setIngredient('D', Material.NETHER_STAR);
 
         Bukkit.removeRecipe(godRecipeKey);
         Bukkit.addRecipe(recipe);
